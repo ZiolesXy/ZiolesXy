@@ -1,7 +1,7 @@
 <p align="center">
   <img src="Cyrene.gif" width="100%" height="275" />
 </p>
-<a href="https://git.io/typing-svg" style:margin-bottom'0'><img src="https://readme-typing-svg.herokuapp.com?font=Cyrene&size=50&letterSpacing=none&duration=1500&color=F746D4&background=FFFFFF00&center=true&vCenter=true&multiline=true&width=1000&height=300&lines=Of+course%2C+;this+will+be+a+romantic+story;like+none+that+has+come+before;+You+think+so+too%2C+right%3F" alt="Typing SVG" /></a>
+<a href="" style:margin-bottom'0'><img src="https://readme-typing-svg.herokuapp.com?font=Cyrene&size=50&letterSpacing=none&duration=1500&color=F746D4&background=FFFFFF00&center=true&vCenter=true&multiline=true&width=1000&height=300&lines=Of+course%2C+;this+will+be+a+romantic+story;like+none+that+has+come+before;+You+think+so+too%2C+right%3F" alt="Typing SVG" /></a>
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pasha_prabasakti) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/pasha-prabasakti-60b7bb318/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@AsTommorowBecomeYesterday) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pashaprabasakti@gmail.com) 
