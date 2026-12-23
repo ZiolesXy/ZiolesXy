@@ -19,6 +19,7 @@
 ![game-online Stats](https://readme-stats-github.pages.dev/api/repo?username=ZiolesXy&repo=game-online&theme=shadow)<br>
 ![ZioPKL Stats](https://readme-stats-github.pages.dev/api/repo?username=ZiolesXy&repo=ZioPKL&theme=shadow)
 ![Clavis Stats](https://readme-stats-github.pages.dev/api/repo?username=ZiolesXy&repo=Clavis&theme=shadow)
+![BSR Calclator](https://readme-stats-github.pages.dev/api/repo?username=ZiolesXy&repo=bsr-calculator&theme=shadow)
 
 ---
 [![](https://visitcount.itsvg.in/api?id=ZiolesXy&icon=0&color=0)](https://visitcount.itsvg.in)
